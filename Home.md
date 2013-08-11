@@ -4,7 +4,7 @@
 
 **Linux**: [[debian]], [[arch]], [[Tips]]
 
-**Tools**: vim, virtualbox, [[vagrant]], [[gdb]], [[git]], [[octopress]]
+**Tools**: vim, virtualbox, [[vagrant]], [[gdb]], [[git]], [[svn]], [[octopress]]
 
 ## Readings
 
