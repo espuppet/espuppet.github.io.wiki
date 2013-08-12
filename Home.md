@@ -8,7 +8,7 @@
 
 ## Software
 
-**Windows**:[[MacType]]
+**Windows**: [[MacType]]
 
 ## Readings
 
