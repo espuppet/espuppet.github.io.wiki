@@ -4,11 +4,9 @@
 
 **Linux**: [[debian]], [[arch]], [[Tips]]
 
-**Tools**: vim, virtualbox, [[vagrant]], [[gdb]], [[git]]
+**Tools**: vim, virtualbox, [[vagrant]], [[gdb]], [[git]], [[Windows软件]]
 
 ## Software
-
-**Windows**: [[MacType]]
 
 ## Readings
 
