@@ -2,6 +2,8 @@
 
 ## Program
 
+**Language**: [[C++]]
+
 **Linux**: [[debian]], [[arch]], [[Tips]]
 
 **Tools**: [[vim]], virtualbox, [[vagrant]], [[gdb]], [[git]], [[Windows软件]]
