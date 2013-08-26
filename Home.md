@@ -8,7 +8,7 @@
 
 **Tools**: [[vim]], virtualbox, [[vagrant]], [[gdb]], [[git]], [[Windows软件]]
 
-**Algorithm**: [[排序|sort]]
+**Algorithm**: [[排序|排序算法]]
 
 ## Software
 
