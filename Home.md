@@ -8,6 +8,8 @@
 
 **Tools**: [[vim]], virtualbox, [[vagrant]], [[gdb]], [[git]], [[Windows软件]]
 
+**Algorithm: [[排序|sort]]
+
 ## Software
 
 ## Readings
