@@ -14,4 +14,4 @@
 
 ## Readings
 
-[[剑指Offer笔记|OfferDesire]]
+[[剑指Offer笔记|剑指Offer读书笔记]]
