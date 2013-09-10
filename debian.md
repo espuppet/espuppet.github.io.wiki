@@ -32,3 +32,6 @@
             
    export PATH=$PATH:/sbin
 
+## 双系统时间不同步
+
+在 注册表项：·HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\TimeZoneInformation\·下中添加一项数据类型为·REG_DWORD·，名称为·RealTimeIsUniversal·，值设为·1·的键值。
