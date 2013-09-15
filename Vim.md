@@ -11,3 +11,11 @@
     set insearch
 
 即时搜索
+
+## 优秀的配置
+
+[spf13-vim](https://github.com/spf13/spf13-vim)
+
+[zaiste/vimfiled](https://github.com/zaiste/vimified)
+
+[maximum-awesome](https://github.com/square/maximum-awesome)
