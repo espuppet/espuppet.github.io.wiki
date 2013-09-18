@@ -40,4 +40,6 @@
 
     apt-get remove linux-image-2.6.32-24-generic
 
+##启用终端的vi模式
 
+    set -o vi
