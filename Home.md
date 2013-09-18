@@ -12,6 +12,8 @@
 
 ## Software
 
+[[firefox]]
+
 ## Readings
 
 [[剑指Offer笔记|剑指Offer读书笔记]]
