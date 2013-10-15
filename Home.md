@@ -2,7 +2,7 @@
 
 ## Program
 
-**Language**: [[C++|C Plus Plus]]
+**Language**: [[C++|C Plus Plus]], [[Python|Python]]
 
 **Linux**: [[debian]], [[arch]], [[Tips]]
 
