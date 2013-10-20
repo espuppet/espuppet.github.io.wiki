@@ -6,7 +6,7 @@
 
 **Linux**: [[debian]], [[arch]], [[Tips]]
 
-**Tools**: [[vim]], virtualbox, [[vagrant]], [[gdb]], [[git]], [[Windows软件]]
+**Tools**: [[vim]], virtualbox, [[vagrant]], [[gdb]], [[git]], [[Windows软件]]，[[Cwgwin]]
 
 **Algorithm**: [[排序|排序算法]]
 
