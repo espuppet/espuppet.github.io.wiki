@@ -39,3 +39,11 @@
 ## 安装flux
 
 [Installing F.lux on Debian Squeeze](http://okomestudio.net/biboroku/?p=1131)
+
+Update:
+
+貌似Ubuntu 13.10和Linux Mint 16下F.lux有些问题，可以使用[redshift](https://github.com/jonls/redshift)替代。安装方法见项目的`HACKING文件`
+
+## 指纹识别
+
+[fingerprint-GUI project](https://launchpad.net/~fingerprint/+archive/fingerprint-gui)
