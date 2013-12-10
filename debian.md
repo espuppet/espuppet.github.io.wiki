@@ -34,7 +34,9 @@
 
 ## 双系统时间不同步
 
-在 注册表项：`HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\TimeZoneInformation\`下中添加一项数据类型为`REG_DWORD`，名称为`RealTimeIsUniversal`，值设为`1`的键值。
+在注册表项：`HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\TimeZoneInformation\`下中添加一项数据类型为`REG_DWORD`，名称为`RealTimeIsUniversal`，值设为`1`的键值，使Windows使用UTC时间。
+
+详情见[Time(简体中文)-ArchWiki](https://wiki.archlinux.org/index.php/Time_%28%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87%29)
 
 ## 安装flux
 
@@ -42,7 +44,7 @@
 
 Update:
 
-貌似Ubuntu 13.10和Linux Mint 16下F.lux有些问题，可以使用[redshift](https://github.com/jonls/redshift)替代。安装方法见项目的`HACKING文件`
+貌似Ubuntu 13.10和Linux Mint 16下F.lux有些问题，可以使用[redshift](https://github.com/jonls/redshift)替代。安装方法见项目的`HACKING`文件
 
 ## 指纹识别
 
