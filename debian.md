@@ -57,3 +57,7 @@ Update:貌似Ubuntu 13.10和Linux Mint 16下F.lux有些问题，可以使用[red
 * 利用`nvidia-xconfig`生成`xorg.conf`，注意对此文件进行修改，否则可能无法进入图形界面
 
 * 如果机子是x86_64，还需要安装32位virtualgl兼容库，地址在[这里](http://sourceforge.net/projects/virtualgl/files/VirtualGL/)。
+
+## Longene Wine QQ缺少`libgtk-x11-2.0`
+
+安装`ia32-libs-gtk`
