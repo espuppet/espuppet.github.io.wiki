@@ -49,3 +49,13 @@ Update:
 ## 指纹识别
 
 [fingerprint-GUI project](https://launchpad.net/~fingerprint/+archive/fingerprint-gui)
+
+## Steam安装
+
+* 安装Nvidia闭源驱动：`apt-add-repository ppa:xorg-edger/ppa`,`apt-get update`,`apt-get install nvidia-current nvidia-settings-current`
+
+* 如果是Intel的集成CPU，可能还需要安装Bumblebe:`apt-get install bumblebee bumblebee-nvidia`
+
+* 利用`nvidia-xconfig`生成`xorg.conf`，注意对此文件进行修改，否则可能无法进入图形界面
+
+* 如果机子是x86_64，还需要安装32位virtualgl兼容库，地址在[这里](http://sourceforge.net/projects/virtualgl/files/VirtualGL/)。
