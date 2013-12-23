@@ -1,5 +1,5 @@
 ##常用插件
-Super Start,Autoproxy,BeefTaco,BetterPrivacy,HTTPSEverywhere,Noscript,Vimperator
+Super Start, Autoproxy, BeefTaco, BetterPrivacy, HTTPSEverywhere, Noscript, Vimperator
 
 ##firefox地址栏搜索引擎URL设置
 
