@@ -17,3 +17,7 @@
 ## Readings
 
 [[剑指Offer笔记|剑指Offer读书笔记]]
+
+## Tips
+
+[[Nexus 7]]
