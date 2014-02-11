@@ -19,3 +19,9 @@
 [zaiste/vimfiled](https://github.com/zaiste/vimified)
 
 [maximum-awesome](https://github.com/square/maximum-awesome)
+
+## YCM配置
+
+arch下缺少libtinfo库
+
+    yoaurt -S libtinfo
