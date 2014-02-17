@@ -1,4 +1,3 @@
-## ArchLinux
 
 - VirtualBox下安装配置Arch遇到的问题
 
@@ -69,6 +68,12 @@
     * Xresources加载
      
         启动相关窗口管理器或桌面环境，需要将其写入`.xinitrc`中，Xresources文件的加载需要在exec之前。
+
+- shadowsocks
+
+    shadowsocks出现导入错误：
+
+        sudo pacman -S python2-setuptools
 
 ### Tips
 
