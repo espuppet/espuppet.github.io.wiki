@@ -33,7 +33,7 @@
      
         使用[Solarized主题](https://github.com/solarized/xresources)
         
-        只需要在.Xresources下将`background`字段加上前缀`xterm`，即改为`xterm*background`即可。
+        只需要在.Xresources下将`background`字段加上前缀`xterm`，即改为`xterm*background`即可。若不起作用，在`~/.bashrc`或`~/.zshrc`内加入`xrdb -load ~/.Xresources`。
         
     * xterm下ls颜色配置
      
@@ -43,7 +43,9 @@
 
         `cp dircolors-solarized/dircolors.256dark ~/.dircolors`
 
-        将`eval `dircolors ~/.dircolors``添加至`~/.bashrc`或者`~/.zshrc`
+        将
+            eval `dircolors ~/.dircolors`
+        添加至`~/.bashrc`或者`~/.zshrc`
         
 - 中文输入
  
