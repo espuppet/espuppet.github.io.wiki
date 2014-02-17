@@ -44,7 +44,9 @@
         `cp dircolors-solarized/dircolors.256dark ~/.dircolors`
 
         将
+            
             eval `dircolors ~/.dircolors`
+        
         添加至`~/.bashrc`或者`~/.zshrc`
         
 - 中文输入
