@@ -26,6 +26,10 @@
 
 `git submodule update --init --recursive`
 
+安装编译依赖
+
+`pacman -S base-devel`
+
 arch下缺少libtinfo库
 
     yoaurt -S libtinfo
