@@ -22,6 +22,10 @@
 
 ## YCM配置
 
+先确认包完整性
+
+`git submodule update --init --recursive`
+
 arch下缺少libtinfo库
 
     yoaurt -S libtinfo
