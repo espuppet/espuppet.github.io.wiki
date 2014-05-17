@@ -30,7 +30,7 @@
 
 `pacman -S base-devel cmake`
 
-进入目录(~/.vim/bundle/YouCompleteMe/)编译
+进入目录(`~/.vim/bundle/YouCompleteMe/`)编译
 
 `./install.sh --clang-completer`
 
