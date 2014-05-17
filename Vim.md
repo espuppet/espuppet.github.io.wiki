@@ -28,7 +28,7 @@
 
 安装编译依赖
 
-`pacman -S base-devel`
+`pacman -S base-devel cmake`
 
 arch下缺少libtinfo库
 
