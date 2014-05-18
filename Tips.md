@@ -43,3 +43,10 @@
 ##启用终端的vi模式
 
     set -o vi
+
+## shadowsocks部署
+
+安装 autoconf,buildessential,libtool,openssl-devel,gcc
+
+./config && make
+
