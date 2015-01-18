@@ -33,3 +33,7 @@
 修改完成后，记得检查存放目录下的私钥(insecure_private_key)
     
 如果导入的box不对，记得检查VAGRANT_HOME/boxes下是否有重名box
+
+### 更改Vagrant的镜像存储位置
+
+当在Vagrant中添加box是，默认Vagrant会将这些虚拟机模板镜像文件存放在`c:\User\<Username>\.Vagrant.d`里。更改方法是，设置 `VAGRANT_HOME`环境变量指向新的位置即可。
